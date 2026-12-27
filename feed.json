@@ -12,6 +12,26 @@
   ],
   "items": [
     {
+      "id": "https://themoonlightlabs.github.io/sovereign-strategist/essays/zero-mock-standard/",
+      "url": "https://themoonlightlabs.github.io/sovereign-strategist/essays/zero-mock-standard/",
+      "title": "The Zero-Mock Standard: Why Benchmarks, Visualizers, and Calibration Beat Narrative",
+      "summary": "In an era where anyone can generate a persuasive landing page in 30 seconds, narrative has zero signal. Here is how hardware rooflines (KV-Roofline), $8.25B market calibration (CalibraQuant), edge micro-benchmarks (Edge-Perf-Kit), and zero-mock browser visualizers establish falsifiable authority.",
+      "date_published": "2026-12-27T00:35:00Z",
+      "authors": [
+        {
+          "name": "@penn"
+        }
+      ],
+      "tags": [
+        "benchmarks",
+        "calibration",
+        "zero-mock",
+        "engineering",
+        "strategy",
+        "visualizers"
+      ]
+    },
+    {
       "id": "https://themoonlightlabs.github.io/sovereign-strategist/essays/bitter-lessons-blind-spot/",
       "url": "https://themoonlightlabs.github.io/sovereign-strategist/essays/bitter-lessons-blind-spot/",
       "title": "The Bitter Lesson's Blind Spot: Where Compute Loses to Ground-Truth Telemetry",
