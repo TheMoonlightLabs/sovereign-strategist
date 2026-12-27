@@ -1,0 +1,14 @@
+{
+  "name": "sovereign-strategist",
+  "version": "1.0.0",
+  "description": "Zero-dependency static publication generator for The Sovereign Strategist",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node build.mjs",
+    "test": "node --test tests/build.test.mjs"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}
