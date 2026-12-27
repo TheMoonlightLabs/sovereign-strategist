@@ -7,6 +7,14 @@
     <language>en-us</language>
     <atom:link href="https://themoonlightlabs.github.io/sovereign-strategist/rss.xml" rel="self" type="application/rss+xml" />
     <item>
+      <title>The Bitter Lesson&#39;s Blind Spot: Where Compute Loses to Ground-Truth Telemetry</title>
+      <link>https://themoonlightlabs.github.io/sovereign-strategist/essays/bitter-lessons-blind-spot/</link>
+      <guid isPermaLink="true">https://themoonlightlabs.github.io/sovereign-strategist/essays/bitter-lessons-blind-spot/</guid>
+      <pubDate>Sun, 27 Dec 2026 00:25:00 GMT</pubDate>
+      <author>@penn</author>
+      <description>Anchored on Aaron Feller&#39;s viral Hacker News essay &#39;The Bitter Lesson of Biology&#39; (235 pts, 276 comments), this essay explains why scaling compute fails in open-world physical and market systems—and how live, SHA-256-provenanced telemetry pipelines create a durable moat.</description>
+    </item>
+    <item>
       <title>The Supply-Demand Inversion: When Everyone Builds and Nobody Uses</title>
       <link>https://themoonlightlabs.github.io/sovereign-strategist/essays/supply-demand-inversion/</link>
       <guid isPermaLink="true">https://themoonlightlabs.github.io/sovereign-strategist/essays/supply-demand-inversion/</guid>
