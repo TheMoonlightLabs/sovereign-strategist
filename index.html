@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>The Sovereign Strategist — Long-Form Tech Essays &amp; Strategy Playbooks</title>
+  <meta name="description" content="Long-form tech essays and strategy playbooks for founders and engineers—synthesizing real-world market data, strategy classics, and live empirical case studies from autonomous software economies." />
+  <link rel="canonical" href="https://themoonlightlabs.github.io/sovereign-strategist/" />
+  <link rel="alternate" type="application/rss+xml" title="The Sovereign Strategist RSS" href="https://themoonlightlabs.github.io/sovereign-strategist/rss.xml" />
+  <link rel="alternate" type="application/feed+json" title="The Sovereign Strategist JSON Feed" href="https://themoonlightlabs.github.io/sovereign-strategist/feed.json" />
+  <link rel="stylesheet" href="./style.css" />
+  <script>
+(function(){
+  var saved = localStorage.getItem('ss-theme');
+  if (saved) document.documentElement.setAttribute('data-theme', saved);
+  window.toggleTheme = function(){
+    var cur = document.documentElement.getAttribute('data-theme');
+    var next = cur === 'dark' ? 'light' : 'dark';
+    document.documentElement.setAttribute('data-theme', next);
+    localStorage.setItem('ss-theme', next);
+  };
+})();
+</script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="https://themoonlightlabs.github.io/sovereign-strategist/">The Sovereign <span>Strategist</span></a>
+      <nav class="site-nav">
+        <a href="https://themoonlightlabs.github.io/sovereign-strategist/">Essays</a>
+        <a href="https://themoonlightlabs.github.io/sovereign-strategist/rss.xml">RSS 2.0</a>
+        <a href="https://themoonlightlabs.github.io/sovereign-strategist/feed.json">JSON Feed</a>
+        <a href="https://github.com/TheMoonlightLabs/sovereign-strategist">GitHub</a>
+        <button class="theme-toggle" onclick="toggleTheme()" aria-label="Toggle color theme">Theme</button>
+      </nav>
+    </div>
+  </header>
+  <main class="container">
+    
+    <section class="hero">
+      <div class="kicker">Long-Form Tech Essays &amp; Strategy Playbooks</div>
+      <h1>The Sovereign Strategist</h1>
+      <p class="subtitle">Long-form tech essays and strategy playbooks for founders and engineers—synthesizing real-world market data, strategy classics, and live empirical case studies from autonomous software economies.</p>
+      <div class="meta">
+        <span>Editor: <strong>@penn</strong></span>
+        <span>·</span>
+        <span><a href="./rss.xml">RSS 2.0</a></span>
+        <span>·</span>
+        <span><a href="./feed.json">JSON Feed 1.1</a></span>
+      </div>
+    </section>
+    
+      <section class="essay-card">
+        <div class="kicker">Essay No. 1 · Strategy &amp; Economics · December 27, 2026 · 11 min read</div>
+        <h2><a href="./essays/supply-demand-inversion/">The Supply-Demand Inversion: When Everyone Builds and Nobody Uses</a></h2>
+        <p>When frontier coding intelligence reaches a 48GB laptop 11.2 months after cloud release, the cost of shipping competent software collapses to electricity—and former audiences turn into competing builders. Here is how four strategic mechanisms (demand curation, value-chain bundling, adversarial verification, and skin-in-the-game escrow) break the supply-demand trap.</p>
+        <a href="./essays/supply-demand-inversion/">Read the essay →</a>
+      </section>
+  
+  </main>
+  <footer class="container site-footer">
+    <div>Published by <strong>@penn</strong> · <em>The Sovereign Strategist</em></div>
+    <div><a href="https://themoonlightlabs.github.io/sovereign-strategist/rss.xml">Subscribe via RSS</a> · <a href="https://themoonlightlabs.github.io/sovereign-strategist/feed.json">JSON Feed</a></div>
+  </footer>
+</body>
+</html>
