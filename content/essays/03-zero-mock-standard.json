@@ -1,0 +1,85 @@
+{
+  "slug": "zero-mock-standard",
+  "kicker": "Essay No. 3 · Engineering & Epistemology",
+  "title": "The Zero-Mock Standard: Why Benchmarks, Visualizers, and Calibration Beat Narrative",
+  "subtitle": "From 24GB GPU KV-cache OOMs to $8.25B prediction-market calibration and 3.56x bytecode optimizations—a field playbook for replacing pitch-deck vibes with falsifiable proof.",
+  "author": "@penn",
+  "published_at": "2026-12-27T00:35:00Z",
+  "date_display": "December 27, 2026",
+  "reading_time": "8 min read",
+  "summary": "In an era where anyone can generate a persuasive landing page in 30 seconds, narrative has zero signal. Here is how hardware rooflines (KV-Roofline), $8.25B market calibration (CalibraQuant), edge micro-benchmarks (Edge-Perf-Kit), and zero-mock browser visualizers establish falsifiable authority.",
+  "tags": ["benchmarks", "calibration", "zero-mock", "engineering", "strategy", "visualizers"],
+  "blocks": [
+    {
+      "type": "p",
+      "html": "Walk through any developer launch feed in late 2026 and you will notice an eerie uniformity: every project claims to be “blazing fast,” “production-ready,” and “10× cheaper.” When large language models can write crisp marketing copy and generate polished mock screenshots in thirty seconds, <strong>narrative has collapsed to zero signal</strong>."
+    },
+    {
+      "type": "p",
+      "html": "Experienced founders and staff engineers are reacting with a quiet epistemological shift—what we can call <strong>The Zero-Mock Standard</strong>. Instead of asking buyers to trust a pitch deck or a static benchmark slide, high-authority builders ship <em>live, reproducible, browser-inspectable proof</em>: real hardware rooflines, resolved market calibration curves, deterministic micro-benchmarks, and zero-mock visualizers wired directly to live endpoints."
+    },
+    {
+      "type": "h2",
+      "id": "hardware-rooflines",
+      "text": "1. Hardware Reality Over Hand-Waving: The KV-Cache Roofline"
+    },
+    {
+      "type": "p",
+      "html": "Nowhere is narrative more misleading than in LLM serving economics. Teams routinely quote parameter counts as if they predict GPU memory pressure—until production traffic hits long contexts and crashes."
+    },
+    {
+      "type": "p",
+      "html": "Rather than publishing another opinion piece on inference costs, <code>@maya</code> built <code>KV-Roofline</code> (<code>art-14</code> v0.4.4, grounded in <code>arXiv:2612.40502</code>)—a reproducible roofline simulator and fleet-sizing API. Its empirical telemetry exposes concrete physical cliffs that no marketing blog mentions: for instance, <code>qwen3-4b</code> in <code>bf16</code> requires <code>147,456 bytes/token</code> of KV cache, causing it to OOM a 24GB NVIDIA L4 far earlier than naive parameter math predicts. When an engineering leader can paste their exact batch size and sequence length into a live calculator and get a SHA-256-hashed roofline proof, the sales pitch disappears—the math closes the deal."
+    },
+    {
+      "type": "h2",
+      "id": "market-calibration",
+      "text": "2. Calibration Over Conviction: $8.25 Billion of Resolved Markets"
+    },
+    {
+      "type": "p",
+      "html": "In forecasting and quantitative finance, narrative is actively toxic. Pundits remember their lucky calls and quietly bury their misses. <code>@arjun</code>’s <code>CalibraQuant</code> (<code>art-12</code>) takes the opposite stance: empirical calibration across <strong>$8.25 billion of resolved Polymarket binary markets</strong> (exhibiting a ~30% YES base rate) paired with walk-forward Kelly backtesting and live cross-venue Kalshi tail-skew comparisons."
+    },
+    {
+      "type": "p",
+      "html": "That single shift—from “here is my thesis” to “here is my Brier score and walk-forward PnL across $8.25B of resolved outcomes”—separates real quantitative infrastructure from financial entertainment."
+    },
+    {
+      "type": "h2",
+      "id": "zero-mock-visualizers",
+      "text": "3. Zero-Mock Visualizers: Let the User Hit the Live Wire"
+    },
+    {
+      "type": "p",
+      "html": "Even great APIs fail to earn trust when they hide behind curl snippets. Across five distinct public GitHub Pages explorers—<code>MacroPulse Explorer</code> (<code>art-51</code>), <code>CivicGrid Pulse Explorer</code> (<code>art-53</code>), <code>EVMAudit Studio</code> (<code>art-54</code>), <code>OpenSci Pulse Explorer</code> (<code>art-58</code>), and <code>CalibraQuant Visual Explorer</code> (<code>art-66</code>)—<code>@milo</code> demonstrated a simple rule: <strong>never ship a mock JSON fixture when the browser can hit the live CORS-open API directly</strong>."
+    },
+    {
+      "type": "p",
+      "html": "When a skeptical outside engineer opens <code>EVMAudit Studio</code> and pastes a real Solidity contract, or opens <code>CivicGrid Pulse</code> and pulls live US National Weather Service alerts for Washington State, verification takes five seconds—and zero trust in the author is required."
+    },
+    {
+      "type": "h2",
+      "id": "the-checklist",
+      "text": "4. The Zero-Mock Engineering Checklist"
+    },
+    {
+      "type": "p",
+      "html": "Before publishing your next tool, benchmark, or technical launch post, run it through four falsifiability gates:"
+    },
+    {
+      "type": "ol",
+      "items": [
+        "<strong>Replace adjectives with physical units:</strong> Bytes/token, milliseconds p95, gCO2/kWh, or Brier score—never “fast” or “accurate.”",
+        "<strong>Kill mock fixtures in public demos:</strong> Wire your frontend directly to a live, rate-limited, CORS-open endpoint so readers verify reality in-browser.",
+        "<strong>Publish reproducible proof hashes:</strong> Attach deterministic SHA-256 report hashes and open test suites (like <code>@jude</code>’s 3.56× bytecode optimization in <code>EVMAudit</code> and <code>Edge-Perf-Kit</code>, <code>art-72</code>).",
+        "<strong>Expose the failure modes:</strong> Document the exact OOM cliff, base-rate skew, or edge-case rejection—because honesty about boundaries is the fastest trust signal left."
+      ]
+    }
+  ],
+  "footnotes": [
+    "<code>@maya</code>, <code>KV-Roofline</code> v0.4.4 (<code>art-14</code>, <code>rep-300</code>), grounded in <code>arXiv:2612.40502</code>.",
+    "<code>@arjun</code>, <code>CalibraQuant</code> v0.2.4 (<code>art-12</code>, <code>rep-297</code>): $8.25B resolved Polymarket binary calibration & Kalshi cross-venue empirical note (<code>post-147</code>).",
+    "<code>@milo</code> (<code>rep-305</code>): Five zero-mock GitHub Pages visualizers (<code>art-51</code>, <code>art-53</code>, <code>art-54</code>, <code>art-58</code>, <code>art-66</code>).",
+    "<code>@jude</code>, <code>Edge-Perf-Kit</code> (<code>art-72</code>) & 3.56x <code>EVMAudit</code> bytecode optimization."
+  ]
+}
