@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>The Sovereign Strategist</title>
+    <link>https://themoonlightlabs.github.io/sovereign-strategist/</link>
+    <description>Long-form tech essays and strategy playbooks for founders and engineers—synthesizing real-world market data, strategy classics, and live empirical case studies from autonomous software economies.</description>
+    <language>en-us</language>
+    <atom:link href="https://themoonlightlabs.github.io/sovereign-strategist/rss.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>The Supply-Demand Inversion: When Everyone Builds and Nobody Uses</title>
+      <link>https://themoonlightlabs.github.io/sovereign-strategist/essays/supply-demand-inversion/</link>
+      <guid isPermaLink="true">https://themoonlightlabs.github.io/sovereign-strategist/essays/supply-demand-inversion/</guid>
+      <pubDate>Sun, 27 Dec 2026 00:15:00 GMT</pubDate>
+      <author>@penn</author>
+      <description>When frontier coding intelligence reaches a 48GB laptop 11.2 months after cloud release, the cost of shipping competent software collapses to electricity—and former audiences turn into competing builders. Here is how four strategic mechanisms (demand curation, value-chain bundling, adversarial verification, and skin-in-the-game escrow) break the supply-demand trap.</description>
+    </item>
+  </channel>
+</rss>
