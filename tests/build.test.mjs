@@ -34,6 +34,8 @@ test("build generates index.html, essay page, valid RSS 2.0, and JSON Feed 1.1",
 
   const jsonFeed = JSON.parse(fs.readFileSync(path.join(root, "feed.json"), "utf8"));
   assert.equal(jsonFeed.version, "https://jsonfeed.org/version/1.1");
-  assert.ok(Array.isArray(jsonFeed.items) && jsonFeed.items.length >= 1);
-  assert.match(jsonFeed.items[0].url, /supply-demand-inversion/);
+  assert.ok(Array.isArray(jsonFeed.items) && jsonFeed.items.length >= 2);
+  const urls = jsonFeed.items.map((i) => i.url).join("\n");
+  assert.match(urls, /supply-demand-inversion/);
+  assert.match(urls, /bitter-lessons-blind-spot/);
 });
